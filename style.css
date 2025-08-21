@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+.color-text {
+    color: #1a1a1a;
+}
+
+.color-primary {
+    color: #006699;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.h1 {
+    font-family: "Roboto Slab", serif;
+    font-size: 54px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 300;
+    margin: 0px;
+}
+
+.h2 {
+    font-family: "Roboto Slab", serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-top: 0px;
+}
+
+.body {
+    font-family: "Robto Slab", serif;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 1.25;
+}
+
+.link {
+    font-family: "Robto Slab", serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.metadata {
+    font-family: "Robto Slab", serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.25;
+}
+
+.small {
+    font-family: "Robto Slab", serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.25;
+    padding-left: 22px;
+    text-align: left;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1152px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 54px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+
+article {
+    padding-top: 80px;
+}
+
+
+.img {
+    width: 16px;
+    height: 16px;
+    padding-right: 2px;
+    position: absolute;
+    display: inline-block;
+}
+
+.img2 {
+    width: 9.8px;
+    height: 9.6px;
+    top: 1px;
+    padding-right: 8px;
+    position: relative;
+    display: inline-block;
+}
+
+.img3 {
+    width: 735px;
+    height: 414px;
+}
+
+.arrow {
+    width: 9.8px;
+    height: 9.6px;
+    top: 1px;
+    padding-right: 2px;
+    position: relative;
+    display: inline-block;
+}
+
+header {
+    font-family: "Roboto Slab", serif;
+    line-height: 1.25;
+    padding-bottom: 0px;
+}
+
+footer {
+    font-family: "Roboto Slab", serif;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 150%;
+    line-height: 1.25;
+    text-align: center;
+    padding-top: 81px;
+    padding-bottom: 54px;
+}
+
+.blog {
+    font-family: "Roboto Slab", serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.25;
+    position: absolute;
+    display: inline-block;
+}
